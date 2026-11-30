@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a2b">
+<title>KAYANA CAPITAL — Virtual AI Office</title>
+<style>
+:root{--bg:#0b1220;--panel:#121f33;--panel2:#192a43;--gold:#d9b66d;--muted:#9eacc1;--line:#293b55;--white:#f4f6fa;--green:#55c49a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#182b46,#0b1220 55%);color:var(--white);font:15px system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:18px 16px 12px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#0d1829ed;backdrop-filter:blur(12px);z-index:5}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:10px}.brand h1{font-size:18px;letter-spacing:1.5px;margin:0;color:var(--gold)}.brand small{color:var(--muted)}.pill{font-size:11px;border:1px solid #6c5830;color:var(--gold);border-radius:20px;padding:5px 9px}
+nav{display:flex;gap:7px;overflow:auto;padding:12px 12px 2px;position:sticky;top:73px;background:#0d1829ed;z-index:4}nav button{white-space:nowrap;background:var(--panel);color:var(--muted);border:1px solid var(--line);padding:9px 12px;border-radius:10px}nav button.active{background:#3a3020;color:#f5d58d;border-color:#806b3d}
+main{padding:16px;max-width:900px;margin:auto}.hero{background:linear-gradient(135deg,#1b304d,#101a2b);border:1px solid #344966;border-radius:18px;padding:18px;margin-bottom:14px}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:2px}.hero h2{margin:7px 0;font-size:25px}.muted{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:12px 0}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:13px}.stat b{font-size:21px;display:block}.stat span{font-size:12px;color:var(--muted)}.section-title{display:flex;justify-content:space-between;align-items:center;margin:20px 0 10px}.section-title h3{margin:0;font-size:16px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.employee{background:linear-gradient(145deg,#1a2b43,#111d30);border:1px solid var(--line);border-radius:15px;padding:13px;min-height:120px}.avatar{width:42px;height:42px;border-radius:13px;background:#344a67;display:grid;place-items:center;font-size:22px;margin-bottom:9px}.employee strong{display:block}.employee small{color:var(--muted);font-size:12px}.status{font-size:10px;color:var(--green);margin-top:8px}.room{background:linear-gradient(135deg,#203a57,#14243a);border:1px solid #38516e;border-radius:15px;padding:14px;margin-bottom:10px}.room .roomtop{display:flex;justify-content:space-between;align-items:center}.room b{color:var(--gold)}button,.btn{cursor:pointer}.primary{background:var(--gold);border:0;color:#1a1a1a;font-weight:700;border-radius:10px;padding:11px 14px}.secondary{background:var(--panel2);border:1px solid var(--line);color:var(--white);border-radius:10px;padding:10px 12px}.field{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0d1829;color:var(--white);margin:6px 0 12px}textarea.field{min-height:90px;resize:vertical}.label{font-size:12px;color:var(--muted)}.report{border-left:3px solid var(--gold);padding:10px 12px;background:#132239;border-radius:0 10px 10px 0;margin:9px 0}.empty{color:var(--muted);text-align:center;padding:24px;border:1px dashed var(--line);border-radius:12px}.hidden{display:none!important}.foot{font-size:11px;color:var(--muted);text-align:center;margin:28px 0 10px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#233b56;padding:10px 15px;border-radius:20px;display:none;z-index:10}
+@media(min-width:650px){.stats{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:repeat(3,1fr)}}
+</style></head>
+<body>
+<header><div class="brand"><div><h1>KAYANA CAPITAL</h1><small>Discipline, Strategy, Excellence.</small></div><span class="pill">AZMI · OWNER</span></div></header>
+<nav id="nav">
+<button class="active" data-page="home">Kantor</button><button data-page="team">Karyawan</button><button data-page="command">Komando</button><button data-page="archive">Arsip</button><button data-page="settings">Info</button>
+</nav>
+<main>
+<section id="home" class="page">
+<div class="hero"><div class="eyebrow">VIRTUAL AI TRADING OFFICE</div><h2>Selamat datang, AZMI.</h2><div class="muted">Pusat kendali perusahaan investasi dan riset multi-pasar.</div><p><span class="pill">MODE SEMI-AUTOMATIS</span> <span class="pill">KEPUTUSAN AKHIR: AZMI</span></p></div>
+<div class="stats"><div class="stat"><b>7</b><span>Departemen AI</span></div><div class="stat"><b id="taskCount">0</b><span>Perintah tersimpan</span></div><div class="stat"><b id="reportCount">0</b><span>Laporan tersimpan</span></div><div class="stat"><b>MANUAL</b><span>Status koneksi data pasar</span></div></div>
+<div class="section-title"><h3>Ruang kantor</h3><span class="muted">Pilih departemen</span></div>
+<div class="room"><div class="roomtop"><b>🏢 Ruang Direksi — Ehsan</b><span>CEO</span></div><p class="muted">Koordinasi tim, rapat manajemen, dan laporan eksekutif.</p></div>
+<div class="room"><div class="roomtop"><b>📊 Ruang Riset — Upin</b><span>Market</span></div><p class="muted">Riset kondisi pasar, sentimen, dan peluang.</p></div>
+<div class="room"><div class="roomtop"><b>📈 Ruang Teknikal — Ipin</b><span>Technical</span></div><p class="muted">Tren, struktur harga, support, resistance, dan skenario.</p></div>
+<div class="room"><div class="roomtop"><b>🌐 Ruang Fundamental — Mei Mei</b><span>Macro</span></div><p class="muted">Berita ekonomi, inflasi, suku bunga, dan kalender ekonomi.</p></div>
+<div class="room"><div class="roomtop"><b>🛡️ Ruang Risiko — Mail</b><span>Risk</span></div><p class="muted">Ukuran posisi, stop loss, batas risiko, dan pemeriksaan rencana.</p></div>
+<div class="room"><div class="roomtop"><b>🎯 Ruang Strategi — Jarjit</b><span>Strategy</span></div><p class="muted">Menggabungkan temuan menjadi rencana trading.</p></div>
+<div class="room"><div class="roomtop"><b>🔍 Ruang Audit — Fizi</b><span>Audit</span></div><p class="muted">Audit kualitas analisis dan evaluasi kinerja.</p></div>
+</section>
+<section id="team" class="page hidden">
+<div class="section-title"><h3>Direktori karyawan</h3><span class="muted">7 personel AI</span></div><div class="grid" id="employees"></div>
+</section>
+<section id="command" class="page hidden">
+<div class="hero"><div class="eyebrow">COMMAND CENTER</div><h2>Perintah AZMI</h2><div class="muted">Buat tugas dan simpan sebagai catatan kerja perusahaan.</div></div>
+<label class="label">Instrumen</label><select id="instrument" class="field"><option>Gold (XAUUSD)</option><option>Forex</option><option>Cryptocurrency</option><option>Saham</option></select>
+<label class="label">Tujuan</label><select id="objective" class="field"><option>Analisis peluang trading</option><option>Analisis kondisi pasar</option><option>Evaluasi strategi</option><option>Analisis risiko</option></select>
+<label class="label">Timeframe</label><select id="timeframe" class="field"><option>H1 + M15</option><option>H4 + H1</option><option>D1 + H4</option><option>Belum ditentukan</option></select>
+<label class="label">Instruksi tambahan</label><textarea id="notes" class="field" placeholder="Tuliskan instruksi untuk Ehsan..."></textarea>
+<button class="primary" id="saveTask">Simpan Perintah</button>
+<p class="muted" style="font-size:12px">Versi ini menyimpan perintah secara lokal. Belum mengirim tugas ke model AI atau melakukan transaksi.</p>
+</section>
+<section id="archive" class="page hidden">
+<div class="section-title"><h3>Arsip perusahaan</h3><button class="secondary" id="export">Ekspor JSON</button></div>
+<div class="muted" style="font-size:12px">Catatan disimpan di penyimpanan browser perangkat ini.</div>
+<div class="section-title"><h3>Perintah tersimpan</h3></div><div id="tasks"></div>
+<div class="section-title"><h3>Laporan manual</h3></div>
+<label class="label">Nama karyawan</label><select id="author" class="field"><option>Ehsan</option><option>Upin</option><option>Ipin</option><option>Mei Mei</option><option>Mail</option><option>Jarjit</option><option>Fizi</option></select>
+<label class="label">Judul laporan</label><input id="reportTitle" class="field" placeholder="Contoh: Analisis XAUUSD">
+<label class="label">Isi laporan</label><textarea id="reportBody" class="field" placeholder="Masukkan isi laporan..."></textarea>
+<button class="primary" id="saveReport">Simpan Laporan</button><div id="reports"></div>
+</section>
+<section id="settings" class="page hidden">
+<div class="hero"><div class="eyebrow">SYSTEM INFORMATION</div><h2>KAYANA CAPITAL V1.0</h2><div class="muted">Prototipe web mobile-first untuk pengembangan aplikasi kantor AI.</div></div>
+<div class="card"><b>Pemilik</b><p class="muted">AZMI</p><b>CEO</b><p class="muted">Ehsan</p><b>Model operasional</b><p class="muted">Hybrid — pekerjaan individu dan rapat manajemen.</p><b>Keamanan keputusan</b><p class="muted">Tidak ada transaksi yang dijalankan. Semua keputusan trading tetap pada AZMI.</p></div>
+<div class="card" style="margin-top:10px"><b>Fitur yang belum aktif</b><p class="muted">AI sungguhan, data pasar live, sinkronisasi cloud, backup otomatis, notifikasi, dan animasi kantor 3D.</p></div>
+</section>
+<div class="foot">KAYANA CAPITAL · Private Internal Prototype · Data demo disimpan di browser perangkat</div>
+</main><div class="toast" id="toast"></div>
+<script>
+const staff=[["AZMI","Owner / Chairman","👑"],["Ehsan","CEO / Managing Director","🏢"],["Upin","Head of Market Research","📊"],["Ipin","Head of Technical Analysis","📈"],["Mei Mei","Head of Fundamental Research","🌐"],["Mail","Head of Risk Management","🛡️"],["Jarjit","Head of Trading Strategy","🎯"],["Fizi","Head of Performance Audit","🔍"]];
+const $=id=>document.getElementById(id);let tasks=JSON.parse(localStorage.getItem("kc_tasks")||"[]"),reports=JSON.parse(localStorage.getItem("kc_reports")||"[]");
+function persist(){localStorage.setItem("kc_tasks",JSON.stringify(tasks));localStorage.setItem("kc_reports",JSON.stringify(reports));render()}
+function toast(s){$("toast").textContent=s;$("toast").style.display="block";setTimeout(()=>$("toast").style.display="none",2200)}
+function render(){$("taskCount").textContent=tasks.length;$("reportCount").textContent=reports.length;$("tasks").innerHTML=tasks.length?tasks.slice().reverse().map(t=>`<div class="report"><b>${esc(t.instrument)} · ${esc(t.objective)}</b><div class="muted">${esc(t.timeframe)} · ${esc(t.date)}</div><p>${esc(t.notes||"Tanpa catatan tambahan")}</p></div>`).join(""):'<div class="empty">Belum ada perintah tersimpan.</div>';$("reports").innerHTML=reports.length?reports.slice().reverse().map(r=>`<div class="report"><b>${esc(r.title)}</b><div class="muted">${esc(r.author)} · ${esc(r.date)}</div><p>${esc(r.body)}</p></div>`).join(""):'<div class="empty">Belum ada laporan.</div>'}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+$("employees").innerHTML=staff.map((e,i)=>`<div class="employee"><div class="avatar">${e[2]}</div><strong>${e[0]}</strong><small>${e[1]}</small><div class="status">${i===0?"PEMILIK":"DEPARTEMEN AKTIF · PROFIL DEMO"}</div></div>`).join("");
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.querySelectorAll(".page").forEach(p=>p.classList.add("hidden"));$(b.dataset.page).classList.remove("hidden")}));
+$("saveTask").onclick=()=>{tasks.push({instrument:$("instrument").value,objective:$("objective").value,timeframe:$("timeframe").value,notes:$("notes").value,date:new Date().toLocaleString("id-ID")});persist();$("notes").value="";toast("Perintah tersimpan di perangkat")};
+$("saveReport").onclick=()=>{if(!$("reportTitle").value.trim()||!$("reportBody").value.trim()){toast("Judul dan isi laporan wajib diisi");return}reports.push({author:$("author").value,title:$("reportTitle").value,body:$("reportBody").value,date:new Date().toLocaleString("id-ID")});persist();$("reportTitle").value="";$("reportBody").value="";toast("Laporan tersimpan")};
+$("export").onclick=()=>{let blob=new Blob([JSON.stringify({tasks,reports,exportedAt:new Date().toISOString()},null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="kayana-capital-archive.json";a.click();URL.revokeObjectURL(a.href);toast("Arsip diekspor")};
+render();
+</script></body></html>
